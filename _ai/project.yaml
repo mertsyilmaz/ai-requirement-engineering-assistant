@@ -1,9 +1,0 @@
-schema_version: 1
-id: ai-requirement-engineering-assistant
-type: code
-status: paused
-visibility: public
-repo: github.com/mertsyilmaz/ai-requirement-engineering-assistant
-related: []
-provides: []
-skills: []
