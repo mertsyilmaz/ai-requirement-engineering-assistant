@@ -40,3 +40,15 @@ yarn-error.log*
 # OS
 .DS_Store
 Thumbs.db
+
+# added by local_workspace/onboard_project.py
+secrets/
+credentials/
+*.pem
+*.key
+.idea/
+*.egg-info/
+dist/
+build/
+node_modules/
+.next/

@@ -1,0 +1,52 @@
+{
+ "README.md": {
+  "sha256": "ea1f2aa0b1d1494ed82d816d2dd12e453c06b303f8ea419f10702a52366f105a",
+  "depth": 2,
+  "lines": 625,
+  "date": "2026-05-11",
+  "body": [
+   "- L1-625 AI Requirement Engineering Assistant",
+   "  - L9-29 Features",
+   "  - L30-99 Analysis Versions",
+   "  - L100-121 Tech Stack",
+   "  - L122-144 Project Structure",
+   "  - L145-161 Requirements",
+   "  - L162-170 Clone Repository",
+   "  - L171-235 Backend Setup",
+   "  - L236-253 Environment Variables",
+   "  - L254-279 Run Backend",
+   "  - L280-307 Frontend Setup",
+   "  - L308-328 How to Use",
+   "  - L329-345 Output",
+   "  - L346-390 V2 Pre-analysis Output",
+   "  - L391-414 V3 Type-aware Output",
+   "  - L415-447 API Endpoint",
+   "  - L448-465 Provider Behavior",
+   "  - L466-475 Fallback Behavior",
+   "  - L476-533 Common Issues",
+   "  - L534-575 Development Notes",
+   "  - L576-614 Updating an Existing Local Copy",
+   "  - L615-625 Future Work"
+  ]
+ },
+ "_ai/decisions.md": {
+  "sha256": "9976d0b128276632cb397d6720f5333988a5728415571d54606aeb89b6a0e7e3",
+  "depth": 2,
+  "lines": 14,
+  "date": "2026-12-01",
+  "body": [
+   "- L1-14 Decisions"
+  ]
+ },
+ "frontend/README.md": {
+  "sha256": "70eafbc7a5fd466aa3213b5a7e1b2a41383cbe5d4e6fc5f4582efc58bdb509d1",
+  "depth": 2,
+  "lines": 70,
+  "date": "2026-04-04",
+  "body": [
+   "- L1-70 Getting Started with Create React App",
+   "  - L5-41 Available Scripts",
+   "  - L42-70 Learn More"
+  ]
+ }
+}
